@@ -1,5 +1,4 @@
 ### Thanks for downloading MyTown2
-Did you know there is a recommended download? Find more info [wiki-home][home].
 
  * You'll need to first move the mod(s) to the **./mods** directory found in your server folder. See forge installation guide if folder doesn't exist. Forge (10.13.1.1219+).
  * Download the required recommended version of [MyEssentials Core][rec-url] - [MyEsC Mirror][rec-url-mirror].
