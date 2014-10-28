@@ -26,6 +26,8 @@ Help
 
 [Server Configs][helpb]
 
+[Tutorial me][helpc]
+
 Submitting Pull Requests
 ========================
 Only work against the Master branch, any other branches should be considered unstable and potentially dangerous.
@@ -52,3 +54,4 @@ Contacting
 [rec-url-mirror]: https://github.com/MyEssentials/MyEssentials-Core/releases
 [helpa]: https://github.com/MyEssentials/MyTown2/wiki/Commands-and-permissions
 [helpb]: https://github.com/MyEssentials/MyTown2/wiki/Configs
+[helpc]: https://github.com/MyEssentials/MyTown2/wiki/Tutorial
