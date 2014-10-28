@@ -20,13 +20,11 @@ Features
 * Protects against multiple Minecraft mods including Tinkers Construct, IC2, Buildcraft 3, ComputerCraft, Minefactory Reloaded, and many more!
 * And much more!
 
-Commands (Players)
-==================
-TODO
+Help
+====
+[Player Commands and permissions][helpa]
 
-Configs (Server)
-================
-TODO
+[Server Configs][helpb]
 
 Submitting Pull Requests
 ========================
@@ -52,3 +50,5 @@ Contacting
 [mirror-url]: https://github.com/MyEssentials/MyTown2/releases
 [rec-url]: http://www.curse.com/mc-mods/minecraft/224243-myessentials-core
 [rec-url-mirror]: https://github.com/MyEssentials/MyEssentials-Core/releases
+[helpa]: https://github.com/MyEssentials/MyTown2/wiki/Commands-and-permissions
+[helpb]: https://github.com/MyEssentials/MyTown2/wiki/Configs
