@@ -48,7 +48,7 @@ Specifies whether or not pvp is allowed in this plot/town. This applies to `all`
 * `false`: Does not allow players to attack each other.
 
 ### `pve`
-Specifies whether or not regular players are allowed to attack/interact with entities that are considered passive (ex: Sheep, Cows, Item Frames etc...)
+Specifies whether or not regular players are allowed to attack/interact with entities that are considered passive (ex: Sheep, Cows, Item Frames etc...) Residents are also protected from damage from regular players from this.
 * `true`: Allows players to attack/interact with passive entities.
 * `false`: Does not allow players to attack/interact with passive entities.
 
