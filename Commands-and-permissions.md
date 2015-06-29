@@ -5,11 +5,13 @@ There are 5 sections to this guide please select from below to see what section 
 
 •	Section **2**: Introduction to creating your town.
 
-  •    Section _**2**.1_: Plots
-
 •	Section **3**: Common commands for your own town.
 
-•	Section **4**: Commands for managing your town with members.
+•	Section **3**.1: Commands for Mayors
+
+•	Section **3**.2: Commands for Residents (the members of your town)
+
+•       Section **4**: Plots
 
 •	Section **5**: TL;DR (Too Long Didn't Read)
 
@@ -97,5 +99,22 @@ There are 5 sections to this guide please select from below to see what section 
 •       Plots: /t plot help
 
         Lists all the command for plots.
+
+## Section 2: Introduction to creating your town:
+In this section you will learn, how you can create your own town with MyTown2
+
+The first thing you have to do is finding a nice place were you want to settle down.
+If you have found your place the next thing to do is checking the chunks around you.
+If you have NEI installed you can simply press F9 to show up the chunks around you.
+
+![](http://i.imgur.com/jJAjZ67.jpg)
+
+
+Check twice to stand in the correct place and use the following command to create your town:
+
+`/t new <name of your town>`
+
+Depending on your server configuration you may have to pay something for creating a town.
+#### Congratulations in creating your first town!
 
 ### Section 2.1: Plots _**(To come)**_
