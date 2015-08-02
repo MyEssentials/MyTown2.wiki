@@ -29,6 +29,7 @@ It will give an error if:
  * Chunk is already claimed by another town.
  * There is a town in a radius (Default: 5 chunks) with the `nearby` flags set to `false`
 
+***
 
 `/town claim [range]` with perm `mytown.cmd.assistant.claim`
 
@@ -39,6 +40,7 @@ It will give an error if:
  * There is a town in a radius (Default: 5 chunks) around one of the chunks with the `nearby` flags set to `false`
  * It is a far claim but the town reached the limit of far claims.
 
+***
 
 `/town unclaim` with perm `mytown.cmd.assistant.unclaim`
 
