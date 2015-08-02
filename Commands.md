@@ -7,9 +7,13 @@
 
 
 Each `/town` can be substituted with `/t` or `/mytown`
+
 Each `/townadmin` can be substituted with `/ta` or `/mytownadmin`
+
 Each parameter in a command that is surrounded by `<>` is necessary.
+
 Each parameter in a command that is surrounded by `[]` is optional.
+
 Each parameter in a command that contains a `|` in between 2 text strings means it can have one of the 2 values.
 
 Syntax errors such as the number not being a positive integer are not included.
