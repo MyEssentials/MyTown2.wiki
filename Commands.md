@@ -211,3 +211,42 @@ Shows info about the town's bank.
 `/town wild perm` with perm `mytown.cmd.everyone.wild.perm`
 Shows the flags, their values and description of the Wilderness (the unclaimed chunks on the server)
 
+## Town commands for anyone
+
+`/town info [town]` with perm `mytown.cmd.outsider.info`
+Shows information about the town.
+If you are a member of a town `/town info` will show info about your town.
+
+***
+
+`/town res <resident>` with perm `mytown.cmd.outsider.res`
+Shows information about a certain `resident`
+
+***
+
+`/town list` with perm `mytown.cmd.outsider.list`
+Lists all the towns.
+
+***
+
+`/town map [on|off]` with perm `mytown.cmd.outsider.map`
+Turns on or off the map.
+
+***
+
+`/town invites` with perm `mytown.cmd.outsider.invites`
+Shows a list of all the town's you have an invite from.
+
+***
+
+`/town accept [town]` with perm `mytown.cmd.outsider.accept`
+Accepts an invitation. `town` is required when you have more than one invitations.
+
+***
+
+`/town refuse [town]` with perm `mytown.cmd.outsider.refuse`
+Refuses an invitation. `town` is required when you have more than one invitations.
+
+***
+
+
