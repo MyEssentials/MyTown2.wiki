@@ -9,7 +9,7 @@ Each `/town` can be substituted with `/t` or `/mytown`
 Each `/townadmin` can be substituted with `/ta` or `/mytownadmin`
 
 ## Town creation and claiming
-_`/town new <name>` with perm `mytown.cmd.outsider.new`_
+**`/town new <name>` with perm `mytown.cmd.outsider.new`**
 
 Creates a new town with the `name` given.
 It will give an error if:
