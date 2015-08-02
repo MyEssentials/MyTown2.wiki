@@ -58,6 +58,7 @@ Removes you from the town.
 It will give an error if:
  * You are the mayor. In which case you might want to either pass mayorship `/town pass <resident>` or delete the town `/town leave delete`.
 
+***
 
 `/town kick <resident>` with perm `mytown.cmd.assistant.kick`
 
@@ -67,11 +68,61 @@ It will give an error if:
  * `resident` is the mayor.
  * `resident` is you.
 
+***
 
 `/town rename <name>` with perm `mytown.cmd.assistant.rename`
 
 Renames the town with the given `name`.
 It will give an error if:
- * `name` given is already in use
+ * `name` given is already in use.
 
+***
 
+`/town setspawn` with perm `mytown.cmd.assistant.setspawn`
+
+Sets the spawn of the town to your current location.
+It will give an error if:
+ * You are not inside the town.
+
+***
+
+`/town invite <resident>` with perm `mytown.cmd.assistant.invite`
+
+Invites the `resident` to your town.
+It will give an error if:
+ * `resident` is already in town.
+
+***
+
+`/town perm` with perm `mytown.cmd.everyone.perm`
+
+***
+
+`/town perm list` with perm `mytown.cmd.everyone.perm.list`
+
+Lists all the flags, their values and descriptions.
+
+***
+
+`/town perm set <flag> <value>` with perm `mytown.cmd.assistant.perm.set`
+
+Sets a flag to the specified value.
+It will give an error if:
+ * `flag` or `value` are invalid.
+
+***
+
+`/town perm whitelist` with perm `mytown.cmd.assistant.perm.whitelist`
+
+Gives the player a whitelister tool to allow certain blocks to be bypassed by protection check. (Currently WIP)
+
+***
+
+`/town promote <resident> <rank>` with perm `mytown.cmd.assistant.promote`
+
+Promotes the `resident` to the given `rank`.
+It will give an error if:
+ * `resident` or `rank` is invalid.
+ * `rank` is Mayor.
+
+***
