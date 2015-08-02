@@ -1,9 +1,11 @@
 # Commands
 1. Town creation and claiming
-2. Town managing
-3. Plot creation
-4. Plot managing
-5. Admin commands
+2. Town commands for 'assistant' residents
+3. Town commands for regular residents
+4. Town commands for anyone
+4. Plot creation
+5. Plot managing
+6. Admin commands
 
 
 Each `/town` can be substituted with `/t` or `/mytown`
@@ -16,7 +18,7 @@ Each parameter in a command that is surrounded by `[]` is optional.
 
 Each parameter in a command that contains a `|` in between 2 text strings means it can have one of the 2 values.
 
-Syntax errors such as the number not being a positive integer are not included.
+Syntax, permission or formatting errors (such as the number not being a positive integer) are not included.
 
 
 ## Town creation and claiming
@@ -51,14 +53,8 @@ It will give an error if:
  * Chunk is the last claim in a town.
 
 
-## Town managing
-`/town leave` with perm `mytown.cmd.everyone.leave`
+## Town commands for 'assistant' residents
 
-Removes you from the town.
-It will give an error if:
- * You are the mayor. In which case you might want to either pass mayorship `/town pass <resident>` or delete the town `/town leave delete`.
-
-***
 
 `/town kick <resident>` with perm `mytown.cmd.assistant.kick`
 
@@ -94,16 +90,6 @@ It will give an error if:
 
 ***
 
-`/town perm` with perm `mytown.cmd.everyone.perm`
-
-***
-
-`/town perm list` with perm `mytown.cmd.everyone.perm.list`
-
-Lists all the flags, their values and descriptions.
-
-***
-
 `/town perm set <flag> <value>` with perm `mytown.cmd.assistant.perm.set`
 
 Sets a flag to the specified value.
@@ -126,3 +112,102 @@ It will give an error if:
  * `rank` is Mayor.
 
 ***
+
+`/town leave delete` with perm `mytown.cmd.mayor.leave.delete`
+
+Deletes the town.
+
+***
+
+`/town bank withdraw <amount>` with perm `mytown.cmd.assistant.bank.withdraw`
+
+Withdraws a certain `amount` from the town's bank.
+
+## Town commands for regular residents
+
+`/town leave` with perm `mytown.cmd.everyone.leave`
+
+Removes you from the town.
+It will give an error if:
+ * You are the mayor. In which case you might want to either pass mayorship `/town pass <resident>` or delete the town `/town leave delete`.
+
+***
+
+`/town spawn` with perm `mytown.cmd.everyone.spawn`
+Returns you to spawn.
+It will give an error if:
+ * You do not have enough money to do this action.
+
+***
+
+`/town select <town>` with perm `mytown.cmd.everyone.select`
+Selects one of the town you are resident of.
+It will give an error if:
+ * You are not part of the given `town`
+
+***
+
+`/town blocks <command>` with perm `mytown.cmd.everyone.blocks`
+
+***
+
+`/town blocks list` with perm `mytown.cmd.everyone.blocks.list`
+Lists all the blocks(chunks) claimed by the town.
+
+***
+
+`/town perm <command>` with perm `mytown.cmd.everyone.perm`
+
+***
+
+`/town perm list` with perm `mytown.cmd.everyone.perm.list`
+
+Lists all the flags, their values and descriptions.
+
+***
+
+`/town ranks <command>` with perm `mytown.cmd.everyone.ranks`
+
+***
+
+`/town ranks list` with perm `mytown.cmd.everyone.ranks.list`
+Lists all the ranks in the town.
+
+***
+
+`/town borders <command>` with perm `mytown.cmd.everyone.borders`
+
+***
+
+`/town borders show` with perm `mytown.cmd.everyone.borders.show`
+Shows the borders of the town by visually replacing some of the blocks with lapis blocks.
+
+***
+
+`/town borders hide` with perm `mytown.cmd.everyone.borders.hide`
+Hides the borders of the town.
+
+***
+
+`/town bank <command>` with perm `mytown.cmd.everyone.bank`
+
+***
+
+`/town bank pay <amount>` with perm `mytown.cmd.everyone.bank.pay`
+Transfers a certain `amount` from the player's balance to the town's bank.
+It will give an error if:
+ * The player doesn't have the `amount` it its inventory.
+***
+
+`/town bank info` with perm `mytown.cmd.everyone.bank.info`
+Shows info about the town's bank.
+
+***
+
+`/town wild <command>` with perm `mytown.cmd.everyone.wild`
+
+***
+
+`/town wild perm` with perm `mytown.cmd.everyone.wild.perm`
+Shows the flags, their values and description of the Wilderness (the unclaimed chunks on the server)
+
