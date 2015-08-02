@@ -10,6 +10,7 @@ Each `/townadmin` can be substituted with `/ta` or `/mytownadmin`
 
 ## Town creation and claiming
 `/town new <name>` with perm `mytown.cmd.outsider.new`
+
 Creates a new town with the `name` given.
 It will give an error if:
  * Name is already in use.
