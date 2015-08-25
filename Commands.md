@@ -1,6 +1,6 @@
 # Commands
 1. Regular player commands
-  * Town creation and claiming
+  * [Town creation and claiming](https://github.com/MyEssentials/MyTown2/wiki/Commands#town-creation-and-claiming)
   * Town commands for 'assistant' residents
   * Town commands for regular residents
   * Town commands for anyone
