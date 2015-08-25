@@ -551,6 +551,14 @@ Shows the borders of the specified town.
 
 Hides the borders of the town that was currently showing them.
 
+***
+
+`/townadmin rename <town> <name>` with perm `mytown.adm.cmd.rename`
+
+Renames the specified town with the given name.
+It will give an error if:
+ * Name is already taken.
+
 ## Admin resident management
 
 `/townadmin res blocks extra set|remove|add <town> <amount>` with perm `mytown.adm.cmd.res.blocks.set|remove|add`
