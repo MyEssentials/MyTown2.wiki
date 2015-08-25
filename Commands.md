@@ -186,7 +186,7 @@ Hides the borders of the town.
 
 ***
 
-`/town bank pay <amount>` with perm `mytown.cmd.everyone.bank.pay`
+`/town bank deposit <amount>` with perm `mytown.cmd.everyone.bank.deposit`
 
 Transfers a certain `amount` from the player's balance to the town's bank.
 It will give an error if:
@@ -381,6 +381,18 @@ Gives the player a plot sell tool. Right click on any of the owned plots and it 
  * Add him as an owner.
  * Remove you and anyone else from the plot.
  * Give you the money specified on the sign.
+
+***
+
+`/town plot limit show` with perm `mytown.cmd.assistant.plot.limit.show`
+
+Shows the limit of how many plots a resident can be owner of inside the town.
+
+***
+
+`/town plot limit set <limit>` with perm `mytown.cmd.assistant.plot.limit.set`
+
+Sets the limit of how many plots a resident can be owner of inside the town.
 
 ## Ranks management
 
