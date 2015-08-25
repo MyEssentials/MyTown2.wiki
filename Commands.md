@@ -31,7 +31,7 @@ Syntax, permission or formatting errors (such as the number not being a positive
 
 ## Town creation and management
 
-*	`/town new <name>` with perm `mytown.cmd.outsider.new`
+	`/town new <name>` with perm `mytown.cmd.outsider.new`
 
 	Creates a new town with the `name` given.
 	It will give an error if:
