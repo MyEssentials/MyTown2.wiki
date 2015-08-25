@@ -4,8 +4,8 @@
   * Town commands for 'assistant' residents
   * Town commands for regular residents
   * Town commands for anyone
-  * Plot creation
-  * Plot managing
+  * Plot management
+  * Rank management
 6. Admin commands
   * Admin town creation and claiming
   * Admin plot management
@@ -119,6 +119,8 @@ It will give an error if:
 `/town leave delete` with perm `mytown.cmd.mayor.leave.delete`
 
 Deletes the town.
+It will give an error if:
+ * You are not the Mayor
 
 ***
 
@@ -150,16 +152,8 @@ It will give an error if:
 
 ***
 
-`/town blocks <command>` with perm `mytown.cmd.everyone.blocks`
-
-***
-
 `/town blocks list` with perm `mytown.cmd.everyone.blocks.list`
 Lists all the blocks(chunks) claimed by the town.
-
-***
-
-`/town perm <command>` with perm `mytown.cmd.everyone.perm`
 
 ***
 
@@ -199,7 +193,8 @@ Hides the borders of the town.
 `/town bank pay <amount>` with perm `mytown.cmd.everyone.bank.pay`
 Transfers a certain `amount` from the player's balance to the town's bank.
 It will give an error if:
- * The player doesn't have the `amount` it its inventory.
+ * The player doesn't have the `amount` in its inventory.
+
 ***
 
 `/town bank info` with perm `mytown.cmd.everyone.bank.info`
@@ -268,4 +263,100 @@ Shows a list of prices for all the things in MyTown2:
  * Teleporting to other town's spawn
  * Town upkeep (price you have to pay each real time day)
  * Claim upkeep (price you have to pay each real time day per town claim)
+
+## Plot management
+
+Most commands here will give an error if:
+ * You are not inside the plot
+ * You do not have owner rights to the plot you are standing in.
+
+***
+
+`/town plot perm set <flag> <value>` with perm `mytown.cmd.everyone.plot.perm.set`
+Sets a flag in the plot you are standing on.
+
+***
+
+`/town plot perm list` with perm `mytown.cmd.everyone.plot.perm.list`
+Lists all the flags with their respective values.
+
+***
+
+`/town plot perm whitelist` with perm `mytown.cmd.everyone.plot.perm.whitelist`
+Gives the whitelister tool to the player. (Currently WIP)
+With the tool you can whitelist a block so that the block will bypass the protection for certain flags. 
+(Ex: whitelisting a furnace for the flag `access` will let anyone use the furnace)
+
+***
+
+`/town plot rename <name>` with perm `mytown.cmd.everyone.plot.rename`
+Renames the plot you are standing in.
+It will give an error if:
+ * The new name is already taken by another plot in the same town.
+
+***
+
+`/town plot new <name>` with perm `mytown.cmd.everyone.plot.new`
+Gives the player a plot selection tool. It will allow the player to select two corners of the wanted plot.
+It will give an error if:
+ * Plot is too small/large.
+ * You have reached the limit of how many plots you can own.
+ * Selection is outside the boundaries of the selected town.
+
+***
+
+`/town plot select reset` with perm `mytown.cmd.everyone.plot.select.reset`
+Resets the selected area of the plot selection tool. 
+It will give  an error if:
+ * You have not selected anything yet.
+
+***
+
+`/town plot show` with perm `mytown.cmd.everyone.plot.show`
+Visually shows all the plots inside of the selected town.
+
+***
+
+`/town plot hide` with perm `mytown.cmd.everyone.plot.hide`
+Visually hides all the plots inside of the selected town.
+
+***
+
+`/town plot add owner <resident>` with perm `mytown.cmd.everyone.plot.add.owner`
+Adds a resident to the owner list of the plot you are standing in.
+Owners have full access to everything inside the plot.
+It will give an error if:
+ * The resident is not in the same town.
+
+***
+
+`/town plot add member <resident>` with perm `mytown.cmd.everyone.plot.add.member`
+Adds a resident to the member list of the plot you are standing in.
+Members can bypass any protection inside the plot but no modify the settings or add anyone else.
+Members do NOT have to be in the same town.
+
+***
+
+`/town plot remove <resident>` with perm `mytown.cmd.everyone.plot.remove`
+Removes a memeber/owner from the plot.
+It will give an error if:
+ * The resident is not a member/owner of the plot.
+
+***
+
+`/town plot info` with perm `mytown.cmd.everyone.plot.info`
+Shows information about the plot you are standing in.
+
+***
+
+`/town plot delete` with perm `mytown.cmd.everyone.plot.delete`
+Deletes the plot you are standing in.
+
+***
+
+`/town plot sell <price>` with perm `mytown.cmd.everyone.plot.sell`
+Gives the player a plot sell tool. Right click on any of the owned plots and it will place a sign that when right clicked by another member of the town it will:
+ * Add him as an owner.
+ * Remove you and anyone else from the plot.
+ * Give you the money specified on the sign.
 
