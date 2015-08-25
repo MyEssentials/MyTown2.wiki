@@ -8,6 +8,8 @@
   * Rank management
 6. Admin commands
   * Admin town creation and claiming
+  * Admin resident management
+  * Admin rank management
   * Admin plot management
   * Other admin commands
 
@@ -425,7 +427,12 @@ It will give an error if:
 
 `/town ranks set <rank> <type>` with perm `mytown.cmd.assistant.ranks.set`
 
-Sets the type of the specified rank.
+Sets the type of the rank. Type can have the values: 
+ * `default` - any players that join gain this rank - is unique
+ * `mayor` - mayor type of rank - is unique
+ * `regular` - any other rank 
+
+
 It will give an error if:
  * The current type of the rank specified is unique.
 
@@ -481,3 +488,68 @@ It will give an error if:
 
 ***
 
+`/townadmin blocks extra set|remove|add <town> <amount>` with perm `mytown.adm.cmd.blocks.extra.set|remove|add`
+
+Sets/removes/add to the amount of extra town blocks a town can have.
+Default for each town is 0
+
+***
+
+`/townadmin blocks far set|remove|add <town> <amount>` with perm `mytown.adm.cmd.blocks.farClaims.set|remove|add`
+
+Sets/removes/add to the amount of maximum far claims a town can have.
+Default for each town is 0. (With config `maxFarClaims`)
+
+## Admin resident management
+
+`/townadmin res blocks extra set|remove|add <town> <amount>` with perm `mytown.adm.cmd.res.blocks.set|remove|add`
+
+Sets/removes/adds to the amount of extra blocks the resident adds to the maximum extra blocks of the town. 
+
+## Admin ranks mananagement
+
+`/townadmin ranks add <town> <name> [templateRank]` with perm `mytown.adm.cmd.ranks.add`
+
+Adds a rank to the specified town. If template rank is specified it will copy its permissions to the newly created rank.
+
+It will give an error if:
+ * Rank already exists in town.
+
+***
+
+`/townadmin ranks remove <town> <rank>` with perm `mytown.adm.cmd.ranks.remove`
+
+Removes a rank from the town.
+It will give an error if:
+ * Rank does not exist.
+ * Rank is of type `mayor` or `default`.
+
+***
+
+`/townadmin ranks set <town> <rank> <type>` with perm `mytown.adm.cmd.ranks.set`
+
+Sets the type of the rank. Type can have the values: 
+ * `default` - any players that join gain this rank - is unique
+ * `mayor` - mayor type of rank - is unique
+ * `regular` - any other rank 
+
+It will give an error if:
+ * The rank you want to set is unique
+
+***
+
+`/townadmin ranks perm add|remove <town> <rank> <perm>` with perm `mytown.adm.cmd.ranks.perm.add|remove`
+
+Adds the perm to the specified rank from the town.
+
+***
+
+`/townadmin ranks perm list <town> <rank>` with perm `mytown.adm.cmd.ranks.perm.list`
+
+Lists the permission of the specified rank from the town.
+
+***
+
+`/townadmin ranks reset <town>` with perm `mytown.adm.cmd.ranks.reset`
+
+Resets the ranks of the specified town to the default settings.
