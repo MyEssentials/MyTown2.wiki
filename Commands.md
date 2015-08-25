@@ -11,6 +11,7 @@
   * Admin resident management
   * Admin rank management
   * Admin plot management
+  * Admin wild management
   * Other admin commands
 
 
@@ -500,6 +501,44 @@ Default for each town is 0
 Sets/removes/add to the amount of maximum far claims a town can have.
 Default for each town is 0. (With config `maxFarClaims`)
 
+***
+
+`/townadmin perm town list <town>` with perm `mytown.adm.cmd.perm.town.list`
+
+Lists the flags and their values from the town specified.
+
+***
+
+`/townadmin perm town set <town> <flag> <value>` with perm `mytown.adm.cmd.perm.town.set`
+
+Sets the flag to the specified value in the town.
+
+***
+
+`/townadmin perm town whitelist <town>` with perm `mytown.adm.cmd.perm.town.whitelist`
+
+Gives the player a whitelister tool.
+
+***
+
+`/townadmin claim <town> [range]` with perm `mytown.adm.cmd.claim`
+
+Claims a chunk for the town specified. The chunk claimed, if unclaimed does not return any money.
+If the chunks are not adjacent to the main claim then it will be considered `one` far claim.
+If range is specified it will claim all the chunks around the player in that radius. Ex: `/townadmin claim <town> 1` will claim a 3x3 of chunks around the player.
+It will give an error if:
+ * One of the chunks is already claimed.
+ * There is a town in a radius (Default: 5 chunks) around one of the chunks with the `nearby` flags set to `false`
+ * It is a far claim but the town reached the limit of far claims.
+
+***
+
+`/townadmin unclaim` with perm `mytown.adm.cmd.unclaim`
+
+Unclaims a chunk.
+It will give an error if:
+ * The chunk is not claimed by any town.
+
 ## Admin resident management
 
 `/townadmin res blocks extra set|remove|add <town> <amount>` with perm `mytown.adm.cmd.res.blocks.set|remove|add`
@@ -620,4 +659,37 @@ Shows information about the plot inside the town.
 `/townadmin plot delete <town> <plot>` with perm `mytown.adm.cmd.plot.delete`
 
 Deletes the plot from the specified town.
+
+## Admin wild management
+
+`/townadmin perm wild list` with perm `mytown.adm.cmd.perm.wild.list`
+
+Lists the flags and their values from the wild.
+
+***
+
+`/townadmin perm wild set <flag> <value>` with perm `mytown.adm.cmd.perm.wild.set`
+
+Sets the specified flag's value to the one specified inside the wild.
+
+## Other admin commands
+
+`/townadmin config reload` with perm `mytown.adm.cmd.config.reload`
+
+Reloads the config files of:
+ * MyTown.cfg
+ * All protection files
+ * DefaultRanks.json
+ * WildPerms.json
+ * FlagsConfig.json
+
+***
+
+`/townadmin safemode <on|off>` with perm `mytown.adm.cmd.safemode`
+
+Changes the state of the server to only allow ops to join the server.
+WARNING: This feature is currently not fully working, usage is not recommended!
+
+***
+
 
