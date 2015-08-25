@@ -9,6 +9,7 @@
 6. Admin commands
   * Admin town creation and claiming
   * Admin plot management
+  * Other admin commands
 
 
 Each `/town` can be substituted with `/t` or `/mytown`
@@ -25,6 +26,7 @@ Syntax, permission or formatting errors (such as the number not being a positive
 
 
 ## Town creation and claiming
+
 `/town new <name>` with perm `mytown.cmd.outsider.new`
 
 Creates a new town with the `name` given.
@@ -57,7 +59,6 @@ It will give an error if:
 
 
 ## Town commands for 'assistant' residents
-
 
 `/town kick <resident>` with perm `mytown.cmd.assistant.kick`
 
@@ -445,3 +446,38 @@ Shows a list of all the perms found in the specified rank or your current rank.
 `/town ranks reset` with perm `mytown.cmd.asssistant.ranks.reset`
 
 Resets the ranks to their default state. Useful if the town was created long ago and no longer has certain perms due to database loading.
+
+## Admin town creation and management
+
+`/townadmin new <name>` with perm `mytown.adm.cmd.new`
+
+Creates an `AdminTown` which:
+ * Does not support adding residents to it by default.
+ * Does not have any ranks (unless `/ta ranks reset <town>` is executed)
+
+***
+
+`/townadmin delete <town>` with perm `mytown.adm.cmd.delete`
+
+Deletes the specified town.
+It will give an error if:
+ * The town with the specified name is not found.
+
+***
+
+`/townadmin add <resident> <town> [rank]` with perm `mytown.adm.cmd.add`
+
+Adds the resident to the specified town with the specified rank or the default rank.
+It will give an error if:
+ * Resident is already in town.
+
+***
+
+`/townadmin kick <resident> <town>` with perm `mytown.adm.cmd.kick`
+
+Kicks the resident from the town.
+It will give an error if:
+ * Resident is not inside the specified town.
+
+***
+
