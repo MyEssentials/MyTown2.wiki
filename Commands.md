@@ -539,6 +539,18 @@ Unclaims a chunk.
 It will give an error if:
  * The chunk is not claimed by any town.
 
+***
+
+`/townadmin borders show <town>` with perm `mytown.adm.cmd.borders.show`
+
+Shows the borders of the specified town.
+
+***
+
+`/townadmin borders hide` with perm `mytown.adm.cmd.borders.hide`
+
+Hides the borders of the town that was currently showing them.
+
 ## Admin resident management
 
 `/townadmin res blocks extra set|remove|add <town> <amount>` with perm `mytown.adm.cmd.res.blocks.set|remove|add`
@@ -692,4 +704,8 @@ WARNING: This feature is currently not fully working, usage is not recommended!
 
 ***
 
+`/townadmin debug itemClass` with perm `mytown.adm.cmd.debug.item`
 
+This is a command used for making protections in an easier way.
+Shows the full class hierarchy of the item in hand.
+If the item is an itemBlock it will show the hierarchy of the block instead.
