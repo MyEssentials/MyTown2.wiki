@@ -1,10 +1,11 @@
 # Commands
-1. Town creation and claiming
-2. Town commands for 'assistant' residents
-3. Town commands for regular residents
-4. Town commands for anyone
-4. Plot creation
-5. Plot managing
+1. Regular player commands
+  * Town creation and claiming
+  * Town commands for 'assistant' residents
+  * Town commands for regular residents
+  * Town commands for anyone
+  * Plot creation
+  * Plot managing
 6. Admin commands
 
 
