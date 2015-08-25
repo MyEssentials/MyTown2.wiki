@@ -7,6 +7,8 @@
   * Plot creation
   * Plot managing
 6. Admin commands
+  * Admin town creation and claiming
+  * Admin plot management
 
 
 Each `/town` can be substituted with `/t` or `/mytown`
@@ -230,8 +232,8 @@ Lists all the towns.
 
 ***
 
-`/town map [on|off]` with perm `mytown.cmd.outsider.map`
-Turns on or off the map.
+`/town map` with perm `mytown.cmd.outsider.map`
+Shows the map (as ASCII characters in chat) of the chunks that are claimed around the player.
 
 ***
 
@@ -250,4 +252,20 @@ Refuses an invitation. `town` is required when you have more than one invitation
 
 ***
 
+`/town invites` with perm `mytown.cmd.outsider.invites`
+Shows a list of the towns from which you have invites.
+
+***
+
+`/town prices` with perm `mytown.cmd.outsider.prices`
+Shows a list of prices for all the things in MyTown2:
+ * Town creation 
+ * Town claim
+ * Additional claim (the price that is added to the town claim for every claim you already have)
+ * Far claim
+ * Teleport to spawn
+ * Setting the spawn of the town
+ * Teleporting to other town's spawn
+ * Town upkeep (price you have to pay each real time day)
+ * Claim upkeep (price you have to pay each real time day per town claim)
 
