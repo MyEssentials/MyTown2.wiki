@@ -6,14 +6,14 @@
   * Town commands for anyone
   * Plot management
   * Rank management
-6. Admin commands
+2. Admin commands
   * Admin town creation and claiming
   * Admin resident management
   * Admin rank management
   * Admin plot management
   * Admin wild management
   * Other admin commands
-
+3. Console-only commands
 
 Each `/town` can be substituted with `/t` or `/mytown`
 
@@ -717,3 +717,9 @@ WARNING: This feature is currently not fully working, usage is not recommended!
 This is a command used for making protections in an easier way.
 Shows the full class hierarchy of the item in hand.
 If the item is an itemBlock it will show the hierarchy of the block instead.
+
+## Console-only commands
+
+`/townadmin db purge` with perm `mytown.adm.cmd.db.purge`
+
+Completely wipes the tables inside the database.
