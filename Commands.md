@@ -566,7 +566,7 @@ It will give an error if:
 
 Sets/removes/adds to the amount of extra blocks the resident adds to the maximum extra blocks of the town. 
 
-## Admin rank mananagement
+## Admin rank management
 
 `/townadmin ranks add <town> <name> [templateRank]` with perm `mytown.adm.cmd.ranks.add`
 
