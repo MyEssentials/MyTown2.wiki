@@ -1,19 +1,20 @@
 # Commands
 1. Regular player commands
   * [Town creation and claiming](https://github.com/MyEssentials/MyTown2/wiki/Commands#town-creation-and-claiming)
-  * Town commands for 'assistant' residents
-  * Town commands for regular residents
-  * Town commands for anyone
-  * Plot management
-  * Rank management
+  * [Town commands for 'assistant' residents](https://github.com/MyEssentials/MyTown2/wiki/Commands#town-commands-for-assistant-residents)
+  * [Town commands for regular residents](https://github.com/MyEssentials/MyTown2/wiki/Commands#town-commands-for-regular-residents)
+  * [Town commands for anyone](https://github.com/MyEssentials/MyTown2/wiki/Commands#town-commands-for-anyone)
+  * [Plot management](https://github.com/MyEssentials/MyTown2/wiki/Commands#plot-management)
+  * [Rank management](https://github.com/MyEssentials/MyTown2/wiki/Commands#rank-management)
 2. Admin commands
-  * Admin town creation and claiming
-  * Admin resident management
-  * Admin rank management
-  * Admin plot management
-  * Admin wild management
-  * Other admin commands
+  * [Admin town creation and claiming](https://github.com/MyEssentials/MyTown2/wiki/Commands#admin-town-creation-and-claiming)
+  * [Admin resident management](https://github.com/MyEssentials/MyTown2/wiki/Commands#admin-resident-management)
+  * [Admin rank management](https://github.com/MyEssentials/MyTown2/wiki/Commands#admin-rank-management)
+  * [Admin plot management](https://github.com/MyEssentials/MyTown2/wiki/Commands#admin-plot-management)
+  * [Admin wild management](https://github.com/MyEssentials/MyTown2/wiki/Commands#admin-wild-creation-and-claiming)
+  * [Other admin commands](https://github.com/MyEssentials/MyTown2/wiki/Commands#other-admin-commands)
 3. Console-only commands
+  * [Database management](https://github.com/MyEssentials/MyTown2/wiki/Commands#database-management)
 
 Each `/town` can be substituted with `/t` or `/mytown`
 
@@ -718,7 +719,7 @@ This is a command used for making protections in an easier way.
 Shows the full class hierarchy of the item in hand.
 If the item is an itemBlock it will show the hierarchy of the block instead.
 
-## Console-only commands
+## Database management
 
 `/townadmin db purge` with perm `mytown.adm.cmd.db.purge`
 
