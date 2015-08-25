@@ -399,7 +399,7 @@ Shows the limit of how many plots a resident can be owner of inside the town.
 
 Sets the limit of how many plots a resident can be owner of inside the town.
 
-## Ranks management
+## Rank management
 
 Some of the commands in this category may not be available due to some config changes.
 Make sure you enable `modifiableRanks` inside the MyTown2 config.
