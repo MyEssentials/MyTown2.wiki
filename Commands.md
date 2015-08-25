@@ -139,6 +139,7 @@ It will give an error if:
 ***
 
 `/town spawn` with perm `mytown.cmd.everyone.spawn`
+
 Returns you to spawn.
 It will give an error if:
  * You do not have enough money to do this action.
@@ -146,6 +147,7 @@ It will give an error if:
 ***
 
 `/town select <town>` with perm `mytown.cmd.everyone.select`
+
 Selects one of the town you are resident of.
 It will give an error if:
  * You are not part of the given `town`
@@ -153,6 +155,7 @@ It will give an error if:
 ***
 
 `/town blocks list` with perm `mytown.cmd.everyone.blocks.list`
+
 Lists all the blocks(chunks) claimed by the town.
 
 ***
@@ -163,25 +166,18 @@ Lists all the flags, their values and descriptions.
 
 ***
 
-`/town ranks <command>` with perm `mytown.cmd.everyone.ranks`
-
-***
-
-`/town ranks list` with perm `mytown.cmd.everyone.ranks.list`
-Lists all the ranks in the town.
-
-***
-
 `/town borders <command>` with perm `mytown.cmd.everyone.borders`
 
 ***
 
 `/town borders show` with perm `mytown.cmd.everyone.borders.show`
+
 Shows the borders of the town by visually replacing some of the blocks with lapis blocks.
 
 ***
 
 `/town borders hide` with perm `mytown.cmd.everyone.borders.hide`
+
 Hides the borders of the town.
 
 ***
@@ -191,6 +187,7 @@ Hides the borders of the town.
 ***
 
 `/town bank pay <amount>` with perm `mytown.cmd.everyone.bank.pay`
+
 Transfers a certain `amount` from the player's balance to the town's bank.
 It will give an error if:
  * The player doesn't have the `amount` in its inventory.
@@ -198,6 +195,7 @@ It will give an error if:
 ***
 
 `/town bank info` with perm `mytown.cmd.everyone.bank.info`
+
 Shows info about the town's bank.
 
 ***
@@ -207,52 +205,62 @@ Shows info about the town's bank.
 ***
 
 `/town wild perm` with perm `mytown.cmd.everyone.wild.perm`
+
 Shows the flags, their values and description of the Wilderness (the unclaimed chunks on the server)
 
 ## Town commands for anyone
 
 `/town info [town]` with perm `mytown.cmd.outsider.info`
+
 Shows information about the town.
 If you are a member of a town `/town info` will show info about your town.
 
 ***
 
 `/town res <resident>` with perm `mytown.cmd.outsider.res`
+
 Shows information about a certain `resident`
 
 ***
 
 `/town list` with perm `mytown.cmd.outsider.list`
+
 Lists all the towns.
 
 ***
 
 `/town map` with perm `mytown.cmd.outsider.map`
+
 Shows the map (as ASCII characters in chat) of the chunks that are claimed around the player.
 
 ***
 
 `/town invites` with perm `mytown.cmd.outsider.invites`
+
 Shows a list of all the town's you have an invite from.
 
 ***
 
 `/town accept [town]` with perm `mytown.cmd.outsider.accept`
+
 Accepts an invitation. `town` is required when you have more than one invitations.
 
 ***
 
 `/town refuse [town]` with perm `mytown.cmd.outsider.refuse`
+
 Refuses an invitation. `town` is required when you have more than one invitations.
 
 ***
 
 `/town invites` with perm `mytown.cmd.outsider.invites`
+
 Shows a list of the towns from which you have invites.
 
 ***
 
 `/town prices` with perm `mytown.cmd.outsider.prices`
+
 Shows a list of prices for all the things in MyTown2:
  * Town creation 
  * Town claim
@@ -273,16 +281,19 @@ Most commands here will give an error if:
 ***
 
 `/town plot perm set <flag> <value>` with perm `mytown.cmd.everyone.plot.perm.set`
+
 Sets a flag in the plot you are standing on.
 
 ***
 
 `/town plot perm list` with perm `mytown.cmd.everyone.plot.perm.list`
+
 Lists all the flags with their respective values.
 
 ***
 
 `/town plot perm whitelist` with perm `mytown.cmd.everyone.plot.perm.whitelist`
+
 Gives the whitelister tool to the player. (Currently WIP)
 With the tool you can whitelist a block so that the block will bypass the protection for certain flags. 
 (Ex: whitelisting a furnace for the flag `access` will let anyone use the furnace)
@@ -290,6 +301,7 @@ With the tool you can whitelist a block so that the block will bypass the protec
 ***
 
 `/town plot rename <name>` with perm `mytown.cmd.everyone.plot.rename`
+
 Renames the plot you are standing in.
 It will give an error if:
  * The new name is already taken by another plot in the same town.
@@ -297,6 +309,7 @@ It will give an error if:
 ***
 
 `/town plot new <name>` with perm `mytown.cmd.everyone.plot.new`
+
 Gives the player a plot selection tool. It will allow the player to select two corners of the wanted plot.
 It will give an error if:
  * Plot is too small/large.
@@ -306,6 +319,7 @@ It will give an error if:
 ***
 
 `/town plot select reset` with perm `mytown.cmd.everyone.plot.select.reset`
+
 Resets the selected area of the plot selection tool. 
 It will give  an error if:
  * You have not selected anything yet.
@@ -313,16 +327,19 @@ It will give  an error if:
 ***
 
 `/town plot show` with perm `mytown.cmd.everyone.plot.show`
+
 Visually shows all the plots inside of the selected town.
 
 ***
 
 `/town plot hide` with perm `mytown.cmd.everyone.plot.hide`
+
 Visually hides all the plots inside of the selected town.
 
 ***
 
 `/town plot add owner <resident>` with perm `mytown.cmd.everyone.plot.add.owner`
+
 Adds a resident to the owner list of the plot you are standing in.
 Owners have full access to everything inside the plot.
 It will give an error if:
@@ -331,6 +348,7 @@ It will give an error if:
 ***
 
 `/town plot add member <resident>` with perm `mytown.cmd.everyone.plot.add.member`
+
 Adds a resident to the member list of the plot you are standing in.
 Members can bypass any protection inside the plot but no modify the settings or add anyone else.
 Members do NOT have to be in the same town.
@@ -338,6 +356,7 @@ Members do NOT have to be in the same town.
 ***
 
 `/town plot remove <resident>` with perm `mytown.cmd.everyone.plot.remove`
+
 Removes a memeber/owner from the plot.
 It will give an error if:
  * The resident is not a member/owner of the plot.
@@ -345,18 +364,72 @@ It will give an error if:
 ***
 
 `/town plot info` with perm `mytown.cmd.everyone.plot.info`
+
 Shows information about the plot you are standing in.
 
 ***
 
 `/town plot delete` with perm `mytown.cmd.everyone.plot.delete`
+
 Deletes the plot you are standing in.
 
 ***
 
 `/town plot sell <price>` with perm `mytown.cmd.everyone.plot.sell`
+
 Gives the player a plot sell tool. Right click on any of the owned plots and it will place a sign that when right clicked by another member of the town it will:
  * Add him as an owner.
  * Remove you and anyone else from the plot.
  * Give you the money specified on the sign.
 
+## Ranks management
+
+Some of the commands in this category may not be available due to some config changes.
+Make sure you enable `modifiableRanks` inside the MyTown2 config.
+
+`/town ranks list` with perm `mytown.cmd.everyone.ranks.list`
+
+Lists all the ranks currently in the town.
+
+***
+
+`/town ranks add <name> [templateRank]` with perm `mytown.cmd.assistant.ranks.add`
+
+Adds a rank to the town with the specified name. If the template rank is specified it will copy all the permissions from it to the newly created rank.
+
+It will give an error if:
+ * Rank with the same name already exists inside the town.
+
+***
+
+`/town ranks remove <rank>` with perm `mytown.cmd.assistant.ranks.remove`
+
+Removed the specified rank from the town.
+It will give an error if:
+ * The rank specified is of type `mayor` or `default`.
+
+***
+
+`/town ranks set <rank> <type>` with perm `mytown.cmd.assistant.ranks.set`
+
+Sets the type of the specified rank.
+It will give an error if:
+ * The current type of the rank specified is unique.
+
+***
+
+`/town ranks perm add|remove <rank> <perm>` with perm `mytown.cmd.assistant.ranks.perm.add|remove`
+
+Adds/removes a perm from the specified rank.
+
+***
+
+`/town ranks perm list [rank]` with perm `mytown.cmd.assistant.ranks.perm.list`
+
+Shows a list of all the perms found in the specified rank or your current rank.
+
+***
+
+`/town ranks reset` with perm `mytown.cmd.asssistant.ranks.reset`
+
+Resets the ranks to their default state. Useful if the town was created long ago and no longer has certain perms due to database loading.
