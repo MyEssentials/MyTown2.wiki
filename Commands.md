@@ -506,7 +506,7 @@ Default for each town is 0. (With config `maxFarClaims`)
 
 Sets/removes/adds to the amount of extra blocks the resident adds to the maximum extra blocks of the town. 
 
-## Admin ranks mananagement
+## Admin rank mananagement
 
 `/townadmin ranks add <town> <name> [templateRank]` with perm `mytown.adm.cmd.ranks.add`
 
@@ -553,3 +553,71 @@ Lists the permission of the specified rank from the town.
 `/townadmin ranks reset <town>` with perm `mytown.adm.cmd.ranks.reset`
 
 Resets the ranks of the specified town to the default settings.
+
+## Admin plot management
+
+`/townadmin plot show <town>` with perm `mytown.adm.cmd.plot.show`
+
+Shows the plots of the specified town.
+
+***
+
+`/townadmin plot hide` with perm `mytown.adm.cmd.plot.hide`
+
+Hides the plots.
+
+***
+
+`/townadmin plot perm set <town> <plot> <flag> <value>` with perm `mytown.adm.cmd.plot.perm.set`
+
+Sets the flag value of the plot from the town specified.
+
+***
+
+`/townadmin plot perm list <town> <plot>` with perm `mytown.adm.cmd.plot.perm.list`
+
+Lists the flags and their values from the plot in the town specified.
+
+***
+
+`/townadmin plot rename <town> <plot> <name>` with perm `mytown.adm.cmd.plot.rename`
+
+Renames the plot specified.
+It will give an error if:
+ * There already exists a plot with the same name.
+
+***
+
+`/townadmin plot add owner <town> <plot> <resident>` with perm `mytown.adm.cmd.plot.add.owner`
+
+Adds an owner to the plot in the town specified.
+It will give an error if:
+ * The resident is not a member of the specified town.
+
+***
+
+`/townadmin plot add member <town> <plot> <resident>` with perm `mytown.adm.cmd.plot.add.member`
+
+Adds a member to the plot in the town specified.
+Members do NOT have to be a resident in the town.
+
+***
+
+`/townadmin plot remove <town> <plot> <resident>` with perm `mytown.adm.cmd.plot.remove`
+
+Removes a member/owner from the plot.
+It will give an error if:
+ * The resident is not a member of the plot.
+
+***
+
+`/townadmin plot info <town> <plot>` with perm `mytown.adm.cmd.plot.info`
+
+Shows information about the plot inside the town.
+
+***
+
+`/townadmin plot delete <town> <plot>` with perm `mytown.adm.cmd.plot.delete`
+
+Deletes the plot from the specified town.
+
