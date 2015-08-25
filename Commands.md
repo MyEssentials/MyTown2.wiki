@@ -1,17 +1,17 @@
 # Commands
 1. Regular player commands
-  * [Town creation and claiming](https://github.com/MyEssentials/MyTown2/wiki/Commands#town-creation-and-claiming)
+  * [Town creation and management](https://github.com/MyEssentials/MyTown2/wiki/Commands#town-creation-and-management)
   * [Town commands for 'assistant' residents](https://github.com/MyEssentials/MyTown2/wiki/Commands#town-commands-for-assistant-residents)
   * [Town commands for regular residents](https://github.com/MyEssentials/MyTown2/wiki/Commands#town-commands-for-regular-residents)
   * [Town commands for anyone](https://github.com/MyEssentials/MyTown2/wiki/Commands#town-commands-for-anyone)
   * [Plot management](https://github.com/MyEssentials/MyTown2/wiki/Commands#plot-management)
   * [Rank management](https://github.com/MyEssentials/MyTown2/wiki/Commands#rank-management)
 2. Admin commands
-  * [Admin town creation and claiming](https://github.com/MyEssentials/MyTown2/wiki/Commands#admin-town-creation-and-claiming)
+  * [Admin town creation and claiming](https://github.com/MyEssentials/MyTown2/wiki/Commands#admin-town-creation-and-management)
   * [Admin resident management](https://github.com/MyEssentials/MyTown2/wiki/Commands#admin-resident-management)
   * [Admin rank management](https://github.com/MyEssentials/MyTown2/wiki/Commands#admin-rank-management)
   * [Admin plot management](https://github.com/MyEssentials/MyTown2/wiki/Commands#admin-plot-management)
-  * [Admin wild management](https://github.com/MyEssentials/MyTown2/wiki/Commands#admin-wild-creation-and-claiming)
+  * [Admin wild management](https://github.com/MyEssentials/MyTown2/wiki/Commands#admin-wild-management)
   * [Other admin commands](https://github.com/MyEssentials/MyTown2/wiki/Commands#other-admin-commands)
 3. Console-only commands
   * [Database management](https://github.com/MyEssentials/MyTown2/wiki/Commands#database-management)
@@ -29,7 +29,7 @@ Each parameter in a command that contains a `|` in between 2 text strings means 
 Syntax, permission or formatting errors (such as the number not being a positive integer) are not included.
 
 
-## Town creation and claiming
+## Town creation and management
 
 `/town new <name>` with perm `mytown.cmd.outsider.new`
 
