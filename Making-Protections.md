@@ -14,7 +14,7 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 
 > Example: a segment can tell the system that the `Creeper` from vanilla Minecraft is a hostile mob that will attack the player when it sees it. The system can use this information to control exactly which mob can spawn in `Towns` or `Plots`.
 
-## Protection files:
+## Protection files
 
 * Each protection file is in json format (more information about the format can be found [HERE](http://www.tutorialspoint.com/json/json_overview.htm)) and needs to be saved as (any_name).json
 * There are only three elements that are needed in each of the protection files:
@@ -22,6 +22,36 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
     * `version` (of type STRING) is the minimum version to which this mod is compatible. The system simply performs a `startsWith` check against the mod version. 
 > Example: if the version that is specified is `0.1` and the mod's actual version is `0.1.10b` the protection will initialize, but if the mod's version is `0.2.20` it will not because `0.2.20` does not start with `0.1`.
     * `segments` (of type ARRAY) which represents an array of all the segments.
+
+### Types of data in the JSON files:
+
+ * `STRING` - a sequence of characters surrounded by `""`
+ * `INTEGER` - an integer
+ * `ARRAY of SOMETHING` - a sequence of things surrounded by `[]` and the character `,` between each of them
+ * `OBJECT` - a set of elements and values surrounded by `{}` and the character `,` between each element-value pair.
+ * `ELEMENT` - an identifier for the information given after it surrouonded by `""` and followed by the character `:`
+ * `CALLER` - essentially an `OBJECT` but with the properties of having the elements:
+    * `type` (of type STRING) represents the type of information that needs to be called. This can have the values:
+       * `METHOD` - represents a method
+       * `FIELD` - represents a field
+       * `FORMULA` - represents a formula (it can only return something of type INTEGER)
+       * `NBT` - represents an NBT tag to get the information
+    * `element` (of type STRING) represents the name of the element
+ * `GETTER` - essentially an `ARRAY of CALLERS`. Uses the first caller on the BASE object given by the type of the segment then all the other callers will be used on the returned object of the previous one. Simply put it's cascading through all the callers.
+> Example: if we have this getter
+`"getterExample": [{
+  "element":"getName",
+  "type":"METHOD"
+},
+{
+  "element":"getFirstCharacter",
+  "type":"METHOD"
+}]
+When this segment is used: 
+ * the first caller will get the name of the given BASE object 
+ * the first will give the result to the next one in line, the second caller
+ * the second caller will use the name given to it and will return the first character in that line of text
+ * the second caller, which is last in line, will return the result to the protection system which then can be used in various ways
 
 ## Segments
 
