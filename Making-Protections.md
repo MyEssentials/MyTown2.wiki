@@ -47,7 +47,9 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 > },
 > {
 >   "element":"getFirstCharacter",
+>
 >   "type":"METHOD"
+>
 > }]`
 
 When this segment is used: 
