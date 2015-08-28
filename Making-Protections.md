@@ -14,3 +14,6 @@ The protection system is based on reading a set of files, each file representing
 
 Each of the file is broken down into, so called, `segments`. Each segment represents something in the mod (entity, tile entity, item, block etc.). The segments tell the protection system what each thing does.
 
+> Example:
+asdasd
+
