@@ -18,4 +18,10 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 
 ### Protection files:
 
-Each protection file is of format .json (more information about the format can be found [HERE](http://www.tutorialspoint.com/json/json_overview.htm))
+* Each protection file is of format .json (more information about the format can be found [HERE](http://www.tutorialspoint.com/json/json_overview.htm))
+* There are only three elements that are needed in each of the protection files:
+    * `modid` (STRING) is the unique identifier of the mod you want to protect against
+    * `version` (STRING) is the minimum version to which this mod is compatible. The system simply performs a `startsWith` check against the mod version. For example: if the version that is specified is `0.1` and the mod's actual version is `0.1.10b` the protection will initialize, but if the mod's version is `0.2.20` it will not because `0.2.20` does not start with `0.1`.
+    * `segments` (ARRAY) which represents an array of all the segments.
+
+ 
