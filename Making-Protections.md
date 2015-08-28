@@ -26,5 +26,6 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 
 ### Segments
 
+## Entity segments
 
  
