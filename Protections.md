@@ -2,9 +2,13 @@
 
 ***
 
-* In order to use the protection you simply download the protection files from https://github.com/MyEssentials/MyTown2-Protections. 
-* Click on Download ZIP for downloading everything in the repository. You can remove README.md as well as it's not needed.
-* Then copy the ones corresponding with the mods you have in <server-path>/config/MyTown/protections and you're done. 
+1. Go to this link: https://github.com/MyEssentials/MyTown2-Protections. 
+2. Click on Download ZIP to download every protection file. You can remove README.md as well as it's not needed.
+3. Copy the ones corresponding with the mods you have installed in (server-path)/config/MyTown/protections and you're done. 
+
+***
+Warnings:
+
 * MyTown will search all subdirectories from the protections folder as well so keep that in mind when you modify the structure of your folder.
 * MyTown will also skip protection that is not compatible with the mods found on the server. (Some protections are version specific!)
 * If a protection file is invalid it will be skipped.
