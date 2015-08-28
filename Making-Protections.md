@@ -72,6 +72,15 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 
    > Example: let's say the object we want to protect against is a `giant zombie` in which case the most reasonable flag to set to is `mobs`, although only setting that is not enough, the system needs to know what value the flag needs to have for it to be denied, in this case it should be `passives`
 
+ * `condition` (of type STRING) [OPTIONAL] - a string using the getters that acts as a condition of when the segment should be checked. If this condition returns `true` the segment is checked.
+      * the format of a single condition is `getter SIGN value` where `SIGN` can have the values:
+            * `==` - for checking if the getter returns a value equal to the one specified
+            * `<`, `<=`, `>=`, `>` - for checking if the getter returns a value less/less-or-equal/more-r-equal/more than the value specified
+      * multiple conditions can be specified with the string `AND` or `OR` in between for the desired logical gate.
+      * the format of a condition string with multiple conditions should be `CONDITION1 AND CONDITION2` or `CONDITION1 OR CONDITION2`
+
+   > Example: let's say we have the getter `isActive` which determines whether or not the tool is able to break blocks in a 5x5 area or not. We don't want to check to occur when the tool can only break one block (since that is taken care of automatically). Therefore a reasonable condition string would be:
+`isActive == true`
 
 ### Elements for entity segments:
 
