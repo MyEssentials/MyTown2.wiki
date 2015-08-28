@@ -48,9 +48,31 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
       * if no value is specified it will default to `TRACKED`
 
 ### Elements for item segments:
+
  * `itemType` (of type STRING) represents how the item should be handled, the valid values are:
-      * BREAK_BLOCK - marks the item for being checked when a block is broken with it
-      * RIGHT_CLICK_BLOCK - marks the item for being checked when a block is right clicked with it
-      * RIGHT_CLICK_AIR - marks the item for being checked when air is right clicked with it
-      * RIGHT_CLICK_ENTITY - marks the item for being checked when an entity is right clicked with it
-      * LEFT_CLICK_BLOCK - marks the item for being checked when a block is left clicked with it
+      * `BREAK_BLOCK` - marks the item for being checked when a block is broken with it
+      * `RIGHT_CLICK_BLOCK` - marks the item for being checked when a block is right clicked with it
+      * `RIGHT_CLICK_AIR` - marks the item for being checked when air is right clicked with it
+      * `RIGHT_CLICK_ENTITY` - marks the item for being checked when an entity is right clicked with it
+      * `LEFT_CLICK_BLOCK` - marks the item for being checked when a block is left clicked with it
+ * `isAdjacent` (of type BOOLEAN) represents whether it should check against the block right/left clicked or the one adjacent to it (as if placing the block and checking against that placed block instead of the one that was placed on) (TODO: better explanation)
+ * `clientUpdate` (of type OBJECT) certain actions in the world are not updated properly when denied through the protection. This represents the area in which the server should send a block update event to prevent de-syncs between the client and the server. This object can have two elements:
+      * `coords` (of type ARRAY of 6 INTEGERS) - represents the rectangular box around the coords of the object. All the integers are relative to the block and should be defined in this order: xMin, yMin, zMin, xMax, yMax, zMax
+      * `directional` (of type BOOLEAN) - represents if the client update volume should be translated based on the direction the player is looking.
+
+
+### Elements for block segments:
+
+ * `blockType` (of type STRING) - represents how the block should be handled, the valid values are:
+     * `LEFT_CLICK` - marks the block for being checked when the block is left clicked
+     * `RIGHT_CLICK` - marks the block for being checked when the block is right clicked
+     * `ANY_CLICK` - marks the block for being checked when the block is left/right clicked
+ * `meta` (of type INTEGER) - represents which meta of the given block this should be checked against. 
+     * `-1` value will ignore the meta of the blocks.
+     * if no value is specified it will default to `-1`
+ * `clientUpdate` (of type OBJECT) certain actions in the world are not updated properly when denied through the protection. This represents the area in which the server should send a block update event to prevent de-syncs between the client and the server. This object can have two elements:
+      * `coords` (of type ARRAY of 6 INTEGERS) - represents the rectangular box around the coords of the clicked block. All the integers are relative to the block and should be defined in this order: xMin, yMin, zMin, xMax, yMax, zMax
+
+### Elements for tile entity segments:
+
+* `hasOwner` (of type BOOLEAN) - represents whether or not the protection system should retain the `owner` of the tile entity 
