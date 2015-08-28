@@ -25,15 +25,20 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 
 ## Segments
 
- * Elements required:
-    * `class` (of type STRING) represents the class to the object you want to protect against. If the object is an item or block you can use the command `/ta debug itemClass` while holding it to find its class.
-    * `type` (of type STRING) represents what this segment is supposed to protect. This can have the values: `entity`, `tileEntity`, `item` or `block`
-    * `flag` (of type STRING or OBJECT) represents what flag is the segment supposed to check against. 
+ Generic elements for all types of segments:
+
+ * `class` (of type STRING) represents the class to the object you want to protect against. If the object is an item or block you can use the command `/ta debug itemClass` while holding it to find its class.
+ * `type` (of type STRING) represents what this segment is supposed to protect. This can have the values: `entity`, `tileEntity`, `item` or `block`
+ * `flag` (of type STRING or OBJECT) represents what flag is the segment supposed to check against. 
 > Example: let's say the object we want to protect against is a `block breaker` in which case the most reasonable flag to set to is `modify` 
 
-         * this can also be defined as an object with the elements:
-             * `name` as the name of the flag
-             * `denialValue` as the value of the flag which should deny the object's actions.
+      * this can also be defined as an object with the elements:
+          * `name` as the name of the flag
+          * `denialValue` as the value of the flag which should deny the object's actions.
 
-      > Example: let's say the object we want to protect against is a `giant zombie` in which case the most reasonable flag to set to is `mobs`, although only setting that is not enough, the system needs to know what value the flag needs to have for it to be denied, in this case it should be `passives`
+   > Example: let's say the object we want to protect against is a `giant zombie` in which case the most reasonable flag to set to is `mobs`, although only setting that is not enough, the system needs to know what value the flag needs to have for it to be denied, in this case it should be `passives`
 
+
+### Elements for entity segments:
+
+ * 
