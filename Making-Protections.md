@@ -33,12 +33,24 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 > Example: let's say the object we want to protect against is a `block breaker` in which case the most reasonable flag to set to is `modify` 
 
       * this can also be defined as an object with the elements:
-          * `name` as the name of the flag
-          * `denialValue` as the value of the flag which should deny the object's actions.
+          * `name` (of type STRING) as the name of the flag
+          * `denialValue` (of type STRING) as the value of the flag which should deny the object's actions.
 
    > Example: let's say the object we want to protect against is a `giant zombie` in which case the most reasonable flag to set to is `mobs`, although only setting that is not enough, the system needs to know what value the flag needs to have for it to be denied, in this case it should be `passives`
 
 
 ### Elements for entity segments:
 
- * 
+ * `entityType` (of type STRING) represents how the entity should be handled, the valid values are:
+      * `TRACKED` - marks the entity for being checked every tick (should be used for hostile mobs to stop them from entering/exist in certain towns)
+      * `PROTECT` - marks the entity for being checked whenever a player tries to interact with it (right/left click etc.)
+      * `PVP` - marks the entity for being checked whenever a player is hit by it.
+      * if no value is specified it will default to `TRACKED`
+
+### Elements for item segments:
+ * `itemType` (of type STRING) represents how the item should be handled, the valid values are:
+      * BREAK_BLOCK - marks the item for being checked when a block is broken with it
+      * RIGHT_CLICK_BLOCK - marks the item for being checked when a block is right clicked with it
+      * RIGHT_CLICK_AIR - marks the item for being checked when air is right clicked with it
+      * RIGHT_CLICK_ENTITY - marks the item for being checked when an entity is right clicked with it
+      * LEFT_CLICK_BLOCK - marks the item for being checked when a block is left clicked with it
