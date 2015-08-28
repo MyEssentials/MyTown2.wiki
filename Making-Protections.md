@@ -75,4 +75,6 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 
 ### Elements for tile entity segments:
 
-* `hasOwner` (of type BOOLEAN) - represents whether or not the protection system should retain the `owner` of the tile entity 
+* `hasOwner` (of type BOOLEAN) - represents whether or not the protection system should retain the `owner` of the tile entity and check against the retained player.
+> Example: let's say we are making a segment for a quarry, if `hasOwner` flag is set to true, the quarry will be able to bypass permission based on the owner's permissions.
+* `xMin`, `yMin`, `zMin`, `xMax`, `yMax`, `zMax` (of type GETTERS) - represents the rectangular box in which the check should occur.
