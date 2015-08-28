@@ -38,7 +38,9 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
        * `NBT` - represents an NBT tag to get the information
     * `element` (of type STRING) represents the name of the element
  * `GETTER` - essentially an `ARRAY of CALLERS`. Uses the first caller on the BASE object given by the type of the segment then all the other callers will be used on the returned object of the previous one. Simply put it's cascading through all the callers.
+
 > Example: if we have this getter
+
 `"getterExample": [{
   "element":"getName",
   "type":"METHOD"
@@ -46,7 +48,8 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 {
   "element":"getFirstCharacter",
   "type":"METHOD"
-}]
+}]`
+
 When this segment is used: 
  * the first caller will get the name of the given BASE object 
  * the first will give the result to the next one in line, the second caller
