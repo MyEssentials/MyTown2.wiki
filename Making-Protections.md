@@ -37,6 +37,7 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
        * `FORMULA` - represents a formula (it can only return something of type INTEGER)
        * `NBT` - represents an NBT tag to get the information
     * `element` (of type STRING) represents the name of the element
+    * `valueType` (of type STRING) [OPTIONAL] represents the class of the object that is should be returned.  
  * `GETTER` - essentially an `ARRAY of CALLERS`. Uses the first caller on the BASE object given by the type of the segment then all the other callers will be used on the returned object of the previous one. Simply put it's cascading through all the callers.
 
 > Example: if we have this getter
