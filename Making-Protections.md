@@ -34,5 +34,6 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
          * this can also be defined as an object with the elements:
              * `name` as the name of the flag
              * `denialValue` as the value of the flag which should deny the object's actions.
+
 > Example: let's say the object we want to protect against is a `giant zombie` in which case the most reasonable flag to set to is `mobs`, although only setting that is not enough, the system needs to know what value the flag needs to have for it to be denied, in this case it should be `passives`
  
