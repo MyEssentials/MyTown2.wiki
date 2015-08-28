@@ -41,14 +41,14 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 
 > Example: if we have this getter
 
-> `"getterExample": [{`
-> `  "element":"getName",`
->   "type":"METHOD"
-> },
-> {
->   "element":"getFirstCharacter",
->   "type":"METHOD"
-> }]`
+	`"getterExample": [{`
+	`  "element":"getName",`
+	  "type":"METHOD"
+	},
+	{
+	  "element":"getFirstCharacter",
+	  "type":"METHOD"
+	}]`
 
 When this segment is used: 
  * the first caller will get the name of the given BASE object 
