@@ -51,7 +51,7 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 	  "type":"METHOD"
 	}]
 
-> When this segment is used: 
+> When this getter is used: 
  * the first caller will get the name of the given BASE object 
  * the first will give the result to the next one in line, the second caller
  * the second caller will use the name given to it and will return the first character in that line of text
