@@ -6,4 +6,3 @@ Please follow the Do's and Don'ts listed below. If you don't, there is a good ch
 
 # Dont's
 1. Don't change the formatting. Why? Because we prefer the format and have agreed upon it across the projects. We want everything to be consistent.
-2. 
