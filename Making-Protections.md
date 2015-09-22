@@ -25,7 +25,7 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 
 ### Types of data in the JSON files:
 
- * `STRING` - a sequence of characters surrounded by `""`
+ * `STRING` - a sequence of characters surrounded by `""` or by `''` when used inside the `condition` element
  * `INTEGER` - an integer
  * `ARRAY of SOMETHING` - a sequence of things surrounded by `[]` and the character `,` between each of them
  * `OBJECT` - a set of elements and values surrounded by `{}` and the character `,` between each element-value pair.
@@ -63,14 +63,8 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 
  * `class` (of type STRING) represents the class to the object you want to protect against. If the object is an item or block you can use the command `/ta debug itemClass` while holding it to find its class.
  * `type` (of type STRING) represents what this segment is supposed to protect. This can have the values: `entity`, `tileEntity`, `item` or `block`
- * `flag` (of type STRING or OBJECT) represents what flag is the segment supposed to check against. 
-> Example: let's say the object we want to protect against is a `block breaker` in which case the most reasonable flag to set to is `modify` 
-
-      * this can also be defined as an object with the elements:
-          * `name` (of type STRING) as the name of the flag
-          * `denialValue` (of type STRING) as the value of the flag which should deny the object's actions.
-
-   > Example: let's say the object we want to protect against is a `giant zombie` in which case the most reasonable flag to set to is `mobs`, although only setting that is not enough, the system needs to know what value the flag needs to have for it to be denied, in this case it should be `passives`
+ * `flags` (of type STRING or ARRAY of STRING) represents what flag is the segment supposed to check against. 
+  > Example: let's say the object we want to protect against is a `block breaker` in which case the most reasonable flag to set to is `modify` 
 
  * `condition` (of type STRING) [OPTIONAL] - a string using the getters that acts as a condition of when the segment should be checked. If this condition returns `true` the segment is checked.
       * the format of a single condition is `getter SIGN value` where `SIGN` can have the values: `==`, `!=`, `<`, `<=`, `>=`, `>` for the desired mathematical condition (note that the last 4 can only be used for INTEGER types)
@@ -82,7 +76,7 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 
 ### Elements for entity segments:
 
- * `entityType` (of type STRING) represents how the entity should be handled, the valid values are:
+ * `actions` (of type STRING or ARRAY of STRING) represents how the entity should be handled, the valid values are:
       * `TRACKED` - marks the entity for being checked every tick (should be used for hostile mobs to stop them from entering/exist in certain towns)
       * `PROTECT` - marks the entity for being checked whenever a player tries to interact with it (right/left click etc.)
       * `PVP` - marks the entity for being checked whenever a player is hit by it.
@@ -90,7 +84,7 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 
 ### Elements for item segments:
 
- * `itemType` (of type STRING) represents how the item should be handled, the valid values are:
+ * `actions` (of type STRING or ARRAY of STRING) represents how the item should be handled, the valid values are:
       * `BREAK_BLOCK` - marks the item for being checked when a block is broken with it
       * `RIGHT_CLICK_BLOCK` - marks the item for being checked when a block is right clicked with it
       * `RIGHT_CLICK_AIR` - marks the item for being checked when air is right clicked with it
@@ -104,7 +98,7 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 
 ### Elements for block segments:
 
- * `blockType` (of type STRING) - represents how the block should be handled, the valid values are:
+ * `actions` (of type STRING or ARRAY of STRING) - represents how the block should be handled, the valid values are:
      * `LEFT_CLICK` - marks the block for being checked when the block is left clicked
      * `RIGHT_CLICK` - marks the block for being checked when the block is right clicked
      * `ANY_CLICK` - marks the block for being checked when the block is left/right clicked
@@ -116,8 +110,8 @@ Each of the file is broken down into, so called, `segments`. Each segment repres
 
 ### Elements for tile entity segments:
 
-* `hasOwner` (of type BOOLEAN) - represents whether or not the protection system should retain the `owner` of the tile entity and check against the retained player.
+* `retainsOwner` (of type BOOLEAN) - represents whether or not the protection system should retain the `owner` of the tile entity (when the block containing that tile entity is placed) and check against the retained player.
  
- > Example: let's say we are making a segment for a quarry, if `hasOwner` flag is set to true, the quarry will be able to bypass permission based on the owner's permissions.
+ > Example: let's say we are making a segment for a quarry, if `retainsOwner` flag is set to true, the quarry will be able to bypass permission based on the owner's permissions.
 * `xMin`, `yMin`, `zMin`, `xMax`, `yMax`, `zMax` (of type GETTERS) - represents the rectangular box in which the check should occur.
       * if not specified the system will use the range set in the config: `defaultProtectionSize`
