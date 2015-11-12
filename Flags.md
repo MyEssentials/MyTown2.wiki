@@ -53,10 +53,14 @@ Specifies whether or not regular players are allowed to attack/interact with ent
 * `false`: Does not allow players to attack/interact with passive entities.
 
 ### `mobs`
-Specifies which type of mobs are allowed to exist (spawn or go inside). 
-* `none`: Does not allow `living` mobs to exist.
-* `passives`: Does not allow mobs that are considered hostile by the server.
-* `all`: Allows everything to exist.
+Specifies whether mobs, (hostile entities), are allowed to exist (spawn or go inside). 
+* `true`: Allows mobs to exist.
+* `false`: Does not allow mobs to exist.
+
+### `entities`
+Specifies whether any entities, (hostile or passive), are allowed to exist (spawn or go inside). 
+* `true`: Allows passive entities, (cows, pigs, etc.), to exist.
+* `false`: Does not allow any entities to exist. (Passive or Hostile).
 
 ### `usage`
 Specifies whether or not regular players are allowed to use (right click) certain items that can damage the plot/town.
