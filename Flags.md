@@ -10,6 +10,7 @@ List:
 * `pvp`
 * `pve`
 * `mobs`
+* `entities`
 * `usage`
 * `activate`
 * `fakers`
